@@ -13,7 +13,7 @@ hideComments = true
 +++
 
 {{< note important >}}
-Текст далее сгенерирован целиком локальной LLM Strata, Qwen3 MoE 35B-A3B на RTX 3070 8 GB по запросу «По сегодняшним экспериментам создай пост в sergeygalkin.github.io, добавь сегодняшние скриншоты из ~/Desktop/»
+Текст далее сгенерирован целиком локальной LLM Strata, Qwen3 MoE 35B-A3B на RTX 3070 8 GB по запросу «По сегодняшним экспериментам создай пост в sergeygalkin.github.io, добавь сегодняшние скриншоты из ~/Desktop/». Возможность этой заметки тоже создал он, через [static/style.css](https://github.com/sergeygalkin/sergeygalkin.github.io/blob/master/static/style.css)
 {{< /note >}}
 
 В этот день я гонял самые разные задачи через локальную LLM. Модель крутится на домашнем сервере (Strata, Qwen3 MoE 35B-A3B на RTX 3070 8 GB), агентная среда — OpenCode. Ниже — что из этого вышло. Все скриншоты заблюрнуты: IP-адреса закрыты, имена пользователей в выводе отсутствуют.
