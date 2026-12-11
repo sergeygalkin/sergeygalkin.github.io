@@ -1,0 +1,10 @@
+{{- /* Callout/note block. Usage: {{< note TYPE "Title" >}}body{{< /note >}}
+     TYPE: note | important | warning | tip (default: note).
+     Title defaults per type, or override with the second argument. */ -}}
+{{- $type := .Get 0 | default "note" -}}
+{{- $titles := dict "note" "Заметка" "important" "Важно" "warning" "Внимание" "tip" "Совет" -}}
+{{- $title := .Get 1 | default (index $titles $type) | default "Заметка" -}}
+<div class="callout callout-{{ $type }}">
+  <div class="callout-title">{{ $title }}</div>
+  <div class="callout-body">{{ .Inner }}</div>
+</div>

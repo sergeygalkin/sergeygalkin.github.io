@@ -1,0 +1,30 @@
+/* Custom styles (loaded after theme CSS via /static/style.css hook).
+   Callout / note blocks used by the {{< note >}} shortcode. */
+
+.callout {
+  margin: 24px 0;
+  padding: 16px 20px;
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  border-left: 4px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 7%, var(--background));
+}
+
+.callout-title {
+  margin: 0 0 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.callout-body {
+  margin: 0;
+}
+
+.callout-body > :first-child {
+  margin-top: 0;
+}
+
+.callout-body > :last-child {
+  margin-bottom: 0;
+}
