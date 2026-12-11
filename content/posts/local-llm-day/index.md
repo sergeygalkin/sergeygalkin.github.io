@@ -13,8 +13,13 @@ hideComments = true
 +++
 
 {{< note important >}}
-Текст далее сгенерирован целиком локальной LLM Strata, Qwen3 MoE 35B-A3B на RTX 3070 8 GB по запросу «По сегодняшним экспериментам создай пост в sergeygalkin.github.io, добавь сегодняшние скриншоты из ~/Desktop/». Возможность этой заметки тоже создал он, через [static/style.css](https://github.com/sergeygalkin/sergeygalkin.github.io/blob/master/static/style.css)
+Текст далее сгенерирован целиком локальной LLM Strata, Qwen3 MoE 35B-A3B на RTX 3070 8 GB по запросу «По сегодняшним экспериментам создай пост в sergeygalkin.github.io, добавь сегодняшние скриншоты из ~/Desktop/». Возможность этой заметки тоже создал оно, через [static/style.css](https://github.com/sergeygalkin/sergeygalkin.github.io/blob/master/static/style.css) и [note.html](https://github.com/sergeygalkin/sergeygalkin.github.io/blob/master/layouts/shortcodes/note.html) в layouts. Так же LLM само коммитило, пушало, следила за CI в githube и чинило если что-то шло не так (например старую версию сабмодуля). Еще отмечу что strata во время генерации жрет cpu нормально (видел 400%) и 24G RAM.
 {{< /note >}}
+{{< note important >}}
+В процессе генерации были падения, примерно такие `Error: the engine stopped unexpectedly (process exited; status unavailable): strata serve: decode expert cache hit rate: 93.1% (229604 hits / 246492 lookups); 71588 more read by the GPU over PCIe or from another GPU (22.5% of all 318080 routed) | strata serve: KV streaming: 95.39% of 238648990 block reads hit VRAM, 44338.7 MiB read from RAM | strata serve; the next request restarts it`, вполне возможно потому что паралельно собирался world в Gentoo, как раз библиотеки qt, а сборка их дело весьма процессорно затратно, 16 ядер загружены полностью, а суммарное пожирание памяти доходило до 52G. Но это opencode не останавливало, он слал новый запрос и все бежало дальше само без проблем.
+{{< /note >}}
+
+# Все далее - исключительно локальная LLM
 
 В этот день я гонял самые разные задачи через локальную LLM. Модель крутится на домашнем сервере (Strata, Qwen3 MoE 35B-A3B на RTX 3070 8 GB), агентная среда — OpenCode. Ниже — что из этого вышло. Все скриншоты заблюрнуты: IP-адреса закрыты, имена пользователей в выводе отсутствуют.
 
