@@ -12,4 +12,4 @@ readingTime = true
 hideComments = false
 +++
 
-{{< gist sergeygalkin e959723bc9a1d5fd75a86f4f6ef7ef7a >}}
+<script src="https://gist.github.com/sergeygalkin/e959723bc9a1d5fd75a86f4f6ef7ef7a.js"></script>
